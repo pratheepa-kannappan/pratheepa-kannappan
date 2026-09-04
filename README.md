@@ -1,6 +1,6 @@
 - 👋 Hi, I’m @pratheepa-kannappan
 - 👀 I’m interested in finding insights in the real world problems 
-- 🌱 I'm lot into DataScience, NLP, ML. 
+- 🌱 I'm lot into Agentic AI, RAG, LLM, KB, DataScience, NLP, ML. 
 
 
 <!---

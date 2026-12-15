@@ -19,10 +19,6 @@
 
 <br/>
 
-
-
-<br/>
-
 ---
 
 ## ✦ &nbsp;Prologue
@@ -42,6 +38,8 @@ I like building systems that don't just *sound* right, but can **prove** they're
 - 🌱 Deep into **Agentic AI · RAG · LLMs · Knowledge Bases · NLP · ML**
 - 🎨 Believer that great engineering and great art both come from obsession with detail
 
+> 🔗 **How to read this page:** every artwork below says *how it was made* and *what it means*, and is tied to one part of my work. Look for **🔗 Connects to** under each piece, and **🎨 Art link** in each section.
+
 <br/>
 
 ---
@@ -51,13 +49,21 @@ I like building systems that don't just *sound* right, but can **prove** they're
 <div align="center">
 <table>
 <tr>
-<td align="center" width="50%">
+<td align="center" width="50%" valign="top">
   <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Monet_-_Impression,_Sunrise.jpg?width=520" width="100%" /><br/>
-  <sub><i>Impression, Sunrise · Claude Monet · 1872</i></sub>
+  <b>Impression, Sunrise</b><br/>
+  <sub><i>Claude Monet · 1872 · oil on canvas</i></sub><br/><br/>
+  <sub>🖌️ <b>How it was made:</b> painted quickly at the harbour of Le Havre, in loose strokes of colour instead of fine detail. Shown in 1874, it gave Impressionism its name.</sub><br/><br/>
+  <sub>💭 <b>Meaning:</b> a moment of light matters more than a perfect outline. The whole scene appears from small strokes.</sub><br/><br/>
+  <sub>🔗 <b>Connects to:</b> my Skills</sub>
 </td>
-<td align="center" width="50%">
+<td align="center" width="50%" valign="top">
   <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Claude_Monet_-_Water_Lilies_-_1906,_Ryerson.jpg?width=520" width="100%" /><br/>
-  <sub><i>Water Lilies · Claude Monet · 1906</i></sub>
+  <b>Water Lilies</b><br/>
+  <sub><i>Claude Monet · 1906 · oil on canvas</i></sub><br/><br/>
+  <sub>🖌️ <b>How it was made:</b> painted from the pond in his own garden at Giverny, which he designed himself. He returned to it for around 250 canvases.</sub><br/><br/>
+  <sub>💭 <b>Meaning:</b> the same subject changes with every hour of light. Sky, water and plants blend into one surface.</sub><br/><br/>
+  <sub>🔗 <b>Connects to:</b> Plant Disease Detection</sub>
 </td>
 </tr>
 </table>
@@ -74,18 +80,20 @@ I like building systems that don't just *sound* right, but can **prove** they're
 
 ---
 
-<!-- daily-ai-news:start -->
-## Today's AI News
+<!-- daily-art-news:start -->
+## 🖼️ Today in the Art World
 
 _Waiting for the first daily update._
 
-<!-- daily-ai-news:end -->
+<!-- daily-art-news:end -->
 
 <br/>
 
 ---
 
 ## 🛠️ &nbsp;The Palette — Skills
+
+> 🎨 **Art link:** like the small strokes of *Impression, Sunrise*, each tool is small on its own. Together they form a complete picture.
 
 <div align="center">
 
@@ -116,18 +124,34 @@ _Waiting for the first daily update._
 
 ---
 
-## 🗿 &nbsp;Gallery II — *Form & Structure*
+## 🗿 &nbsp;Gallery II — *Indian Sculptors: Form & Labour*
 
 <div align="center">
 <table>
 <tr>
-<td align="center" width="33%">
-  <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Michelangelo's_David_-_right_view_2.jpg?width=360" width="100%" /><br/>
-  <sub><i>David · Michelangelo</i></sub>
+<td align="center" width="33%" valign="top">
+  <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Statue_of_Unity,_as_dedicated_on_October_31,_2018_%28cropped%29.jpg?width=360" width="100%" /><br/>
+  <b>Statue of Unity</b><br/>
+  <sub><i>Ram V. Sutar · 2018 · Kevadia, Gujarat</i></sub><br/><br/>
+  <sub>🖌️ <b>How it was made:</b> a concrete-and-steel core, wrapped in an outer skin of bronze. It stands 182 m tall.</sub><br/><br/>
+  <sub>💭 <b>Meaning:</b> a tribute to Sardar Vallabhbhai Patel, who helped bring India's princely states together as one nation.</sub><br/><br/>
+  <sub>🔗 <b>Connects to:</b> my Internship</sub>
 </td>
-<td align="center" width="33%">
-  <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Rodin_TheThinker.jpg?width=360" width="100%" /><br/>
-  <sub><i>The Thinker · Auguste Rodin</i></sub>
+<td align="center" width="33%" valign="top">
+  <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Triumph_of_Labour_at_Marina_Beach.jpg?width=360" width="100%" /><br/>
+  <b>Triumph of Labour</b><br/>
+  <sub><i>Debi Prasad Roy Chowdhury · 1959 · Marina Beach, Chennai</i></sub><br/><br/>
+  <sub>🖌️ <b>How it was made:</b> cast in bronze, showing four men caught mid-strain as they push a huge rock.</sub><br/><br/>
+  <sub>💭 <b>Meaning:</b> the strength and dignity of working people, and what a group can move together.</sub><br/><br/>
+  <sub>🔗 <b>Connects to:</b> Log Failure Prediction</sub>
+</td>
+<td align="center" width="33%" valign="top">
+  <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Santhal_Family_by_Ramkinkar_Baij_05.jpg?width=360" width="100%" /><br/>
+  <b>Santhal Family</b><br/>
+  <sub><i>Ramkinkar Baij · 1938 · Santiniketan, West Bengal</i></sub><br/><br/>
+  <sub>🖌️ <b>How it was made:</b> modelled outdoors in cement and laterite gravel, a rough and earthy material.</sub><br/><br/>
+  <sub>💭 <b>Meaning:</b> a father, mother, child and dog carry their belongings to a new place. Ordinary migrants are given monumental dignity.</sub><br/><br/>
+  <sub>🔗 <b>Connects to:</b> Workshops & Training</sub>
 </td>
 </tr>
 </table>
@@ -146,6 +170,8 @@ _Waiting for the first daily update._
 
 ## 💼 &nbsp;Atelier — Internship Experience
 
+> 🎨 **Art link:** the *Statue of Unity* is a hidden core of concrete and steel under a bronze face. *Ticket Intelligence* works the same way: a backend, database and retrieval core under a clean interface.
+
 ### 🔹 AI & Backend Engineering Intern · **PRODAPT** · 4 months
 
 **Ticket Intelligence POC-II — a grounded IT-support assistant (hybrid RAG)**
@@ -163,25 +189,41 @@ _Waiting for the first daily update._
 
 ---
 
-## 🖼️ &nbsp;Gallery III — *Featured Projects*
+## 🖼️ &nbsp;Gallery III — *Faces*
 
 <div align="center">
 <table>
 <tr>
-<td align="center" width="50%">
+<td align="center" width="50%" valign="top">
   <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Mona_Lisa,_by_Leonardo_da_Vinci,_from_C2RMF_retouched.jpg?width=300" height="230" /><br/>
-  <sub><i>Mona Lisa · Leonardo da Vinci</i></sub>
+  <b>Mona Lisa</b><br/>
+  <sub><i>Leonardo da Vinci · c. 1503–1519 · oil on poplar panel</i></sub><br/><br/>
+  <sub>🖌️ <b>How it was made:</b> many ultra-thin glazes of oil paint, layered so the edges of the face melt together without hard lines. The technique is called sfumato.</sub><br/><br/>
+  <sub>💭 <b>Meaning:</b> a face that speaks without words. The expression changes with where you look.</sub><br/><br/>
+  <sub>🔗 <b>Connects to:</b> VIMOZHI</sub>
 </td>
-<td align="center" width="50%">
+<td align="center" width="50%" valign="top">
   <img src="https://commons.wikimedia.org/wiki/Special:FilePath/1665_Girl_with_a_Pearl_Earring.jpg?width=300" height="230" /><br/>
-  <sub><i>Girl with a Pearl Earring · Johannes Vermeer</i></sub>
+  <b>Girl with a Pearl Earring</b><br/>
+  <sub><i>Johannes Vermeer · c. 1665 · oil on canvas</i></sub><br/><br/>
+  <sub>🖌️ <b>How it was made:</b> a <i>tronie</i>, a character study rather than a commissioned portrait. The costly ultramarine of the turban is set against a dark background, and the pearl is only a few strokes of light.</sub><br/><br/>
+  <sub>💭 <b>Meaning:</b> a single turn of the head, caught in exact light. Every detail is deliberate.</sub><br/><br/>
+  <sub>🔗 <b>Connects to:</b> FinSage</sub>
 </td>
 </tr>
 </table>
 </div>
 
+<br/>
+
+---
+
+## 🚀 &nbsp;Featured Projects
+
 ### ⭐ FinSage — *Auditable GraphRAG for Financial Document Intelligence*
 `Python` `Neo4j` `FAISS` `BM25` `Streamlit` `Groq`
+
+> 🎨 **Art link:** *Girl with a Pearl Earring*. Vermeer placed every highlight with intent, and FinSage traces every number to the exact filing cell it came from.
 
 - Question-answering over **Apple, Microsoft & Amazon SEC 10-K filings (FY2024–25)** — parsed inline-XBRL into **403 tables, 8,445 typed numeric facts, 1,604 chunks** and a **Neo4j graph of 9,966 nodes**.
 - Fused **dense (BGE + FAISS), BM25 and graph retrieval** with RRF + cross-encoder reranking, lifting held-out **MRR@10 from 0.626 → 0.960**.
@@ -190,14 +232,23 @@ _Waiting for the first daily update._
 
 ### 🤟 VIMOZHI — *Voice to Indian Sign Language*
 `Whisper` `NLP` `Media Pipeline`
+
+> 🎨 **Art link:** *Mona Lisa*. A face and a gesture can carry meaning without a spoken word, and sign language does the same with hands and expression.
+
 - Real-time speech-to-sign-language pipeline to help bridge the communication gap between the hearing and deaf community.
 
 ### 📜 Log Failure Prediction System — *Big Data*
 `Hadoop` `MapReduce` `Pig` `PySpark MLlib` `Llama-3`
+
+> 🎨 **Art link:** *Triumph of Labour*. Four figures move a rock none of them could move alone, and MapReduce splits one huge log job across many workers.
+
 - Cleaned and standardized raw HDFS/BGL logs, then predicted cluster failures and automated **root-cause playbooks** with Llama-3 via Groq.
 
 ### 🌿 Plant Disease Detection — *ML Model Comparison*
 `MobileNet` `VGG16` `ResNet18` `Streamlit`
+
+> 🎨 **Art link:** *Water Lilies*. Monet studied the same plants again and again in changing light, and this project compares three models on the same leaves to see which one sees best.
+
 - Benchmarked three CNNs for accuracy and performance; deployed the best as a Streamlit app.
 
 <br/>
@@ -211,6 +262,8 @@ _Waiting for the first daily update._
 ---
 
 ## 🎓 &nbsp;Workshops, Training & Certifications
+
+> 🎨 **Art link:** *Santhal Family*. A family carries everything it needs to a new place, and each workshop gave me something to carry into the next project.
 
 - 🏅 **Google — Gen AI Leader Edition** (Launchpad for Women, APAC): built multiple chatbots, designed an **agentic AI architecture** for workflow automation, contributed to a review paper on **LLM-as-a-judge**
 - 💼 **Deloitte** — AI in Finance workshop

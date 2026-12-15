@@ -19,11 +19,7 @@
 
 <br/>
 
-<div align="center">
-  <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Van_Gogh_-_Starry_Night_-_Google_Art_Project.jpg?width=900" width="78%" alt="The Starry Night, Vincent van Gogh" />
-  <br/>
-  <sub><i>The Starry Night · Vincent van Gogh · 1889 — the sky this profile is built around</i></sub>
-</div>
+
 
 <br/>
 
@@ -121,10 +117,6 @@ I like building systems that don't just *sound* right, but can **prove** they're
 <td align="center" width="33%">
   <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Rodin_TheThinker.jpg?width=360" width="100%" /><br/>
   <sub><i>The Thinker · Auguste Rodin</i></sub>
-</td>
-<td align="center" width="33%">
-  <img src="https://commons.wikimedia.org/wiki/Special:FilePath/VenusMilo.jpg?width=360" width="100%" /><br/>
-  <sub><i>Venus de Milo · Alexandros of Antioch</i></sub>
 </td>
 </tr>
 </table>

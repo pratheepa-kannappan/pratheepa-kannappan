@@ -179,7 +179,7 @@ _Waiting for the first daily update._
 - 🏗️ Architected a **nine-phase, local-first** support & analytics assistant combining **MySQL, FAISS, an Obsidian relationship graph, local Ollama**, and a **FastAPI + React/Vite** interface.
 - 🔎 Built **two-stage semantic retrieval** (all-MiniLM-L6-v2 + lexical reranker) with grounding safeguards: SQL-only exact figures & SLA calculations, citation and numeric validation, and a deterministic fallback.
 - 🔐 Implemented **database-backed RBAC** and a question-centred **Cytoscape evidence graph**; evaluated **Neo4j GraphRAG** and migrated to an Obsidian Markdown graph.
-- 📚 Authored a **57-page architecture record with 22 diagrams**.
+.
 
 **Earlier work**
 - 🛡️ **RBAC Gateway API** — authentication & fine-grained authorization middleware for resource requests, approvals and allocations.

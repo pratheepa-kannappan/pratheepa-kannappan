@@ -130,20 +130,11 @@ _Waiting for the first daily update._
 <table>
 <tr>
 <td align="center" width="33%" valign="top">
-  <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Statue_of_Unity,_as_dedicated_on_October_31,_2018_%28cropped%29.jpg?width=360" width="100%" /><br/>
-  <b>Statue of Unity</b><br/>
-  <sub><i>Ram V. Sutar · 2018 · Kevadia, Gujarat</i></sub><br/><br/>
-  <sub>🖌️ <b>How it was made:</b> a concrete-and-steel core, wrapped in an outer skin of bronze. It stands 182 m tall.</sub><br/><br/>
-  <sub>💭 <b>Meaning:</b> a tribute to Sardar Vallabhbhai Patel, who helped bring India's princely states together as one nation.</sub><br/><br/>
-  <sub>🔗 <b>Connects to:</b> my Internship</sub>
-</td>
-<td align="center" width="33%" valign="top">
   <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Triumph_of_Labour_at_Marina_Beach.jpg?width=360" width="100%" /><br/>
   <b>Triumph of Labour</b><br/>
   <sub><i>Debi Prasad Roy Chowdhury · 1959 · Marina Beach, Chennai</i></sub><br/><br/>
   <sub>🖌️ <b>How it was made:</b> cast in bronze, showing four men caught mid-strain as they push a huge rock.</sub><br/><br/>
   <sub>💭 <b>Meaning:</b> the strength and dignity of working people, and what a group can move together.</sub><br/><br/>
-  <sub>🔗 <b>Connects to:</b> Log Failure Prediction</sub>
 </td>
 <td align="center" width="33%" valign="top">
   <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Santhal_Family_by_Ramkinkar_Baij_05.jpg?width=360" width="100%" /><br/>
@@ -151,7 +142,6 @@ _Waiting for the first daily update._
   <sub><i>Ramkinkar Baij · 1938 · Santiniketan, West Bengal</i></sub><br/><br/>
   <sub>🖌️ <b>How it was made:</b> modelled outdoors in cement and laterite gravel, a rough and earthy material.</sub><br/><br/>
   <sub>💭 <b>Meaning:</b> a father, mother, child and dog carry their belongings to a new place. Ordinary migrants are given monumental dignity.</sub><br/><br/>
-  <sub>🔗 <b>Connects to:</b> Workshops & Training</sub>
 </td>
 </tr>
 </table>

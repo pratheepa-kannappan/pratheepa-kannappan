@@ -74,6 +74,17 @@ I like building systems that don't just *sound* right, but can **prove** they're
 
 ---
 
+<!-- daily-ai-news:start -->
+## Today's AI News
+
+_Waiting for the first daily update._
+
+<!-- daily-ai-news:end -->
+
+<br/>
+
+---
+
 ## 🛠️ &nbsp;The Palette — Skills
 
 <div align="center">

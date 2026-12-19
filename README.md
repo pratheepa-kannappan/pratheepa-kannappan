@@ -76,18 +76,7 @@ I like building systems that don't just *sound* right, but can **prove** they're
 
 </div>
 
-<br/>
 
----
-
-<!-- daily-art-news:start -->
-## 🖼️ Today in the Art World
-
-_Waiting for the first daily update._
-
-<!-- daily-art-news:end -->
-
-<br/>
 
 ---
 
